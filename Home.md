@@ -1,5 +1,3 @@
-# Windows Docker Mediastack — Wiki Home
-
 Welcome! This wiki has step-by-step directions for every part of the setup. Pick the page you need:
 
 ---
