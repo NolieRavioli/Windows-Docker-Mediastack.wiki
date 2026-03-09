@@ -1,5 +1,3 @@
-# Docker Compose Configuration
-
 > How to download, edit, and run the compose file.
 
 Pick your setup:
