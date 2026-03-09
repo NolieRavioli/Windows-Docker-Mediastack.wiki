@@ -1,5 +1,3 @@
-# Docker Desktop Installation on Windows 11
-
 > Step-by-step. No theory — just do it.
 
 **[🏠 Wiki Home](/NolieRavioli/Windows-Docker-Mediastack/wiki/)** | **[➡️ Docker Compose Configuration](/NolieRavioli/Windows-Docker-Mediastack/wiki/Docker-Compose-Configuration)**
