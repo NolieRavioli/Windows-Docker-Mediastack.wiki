@@ -2,7 +2,7 @@
 
 > Step-by-step. No theory — just do it.
 
-**[🏠 Home](../)**  **[➡️ Docker Compose Configuration](Docker-Compose-Configuration)**
+**[🏠 Home](..)**  **[➡️ Docker Compose Configuration](Docker-Compose-Configuration)**
 
 ---
 
@@ -89,4 +89,4 @@
 
 ---
 
-**[🏠 Home](../)**  **[➡️ Docker Compose Configuration](Docker-Compose-Configuration)**
+**[🏠 Home](..)**  **[➡️ Docker Compose Configuration](Docker-Compose-Configuration)**
