@@ -14,9 +14,9 @@ Extract the repo, copy the stack template you want to `docker-compose.yml`, repl
 
 ### Step 1 - Download and Extract the Repo
 
-1. Download [Windows-Docker-Mediastack](https://github.com/NolieRavioli/Windows-Docker-Mediastack/tree/main) from GitHub with the green `<> Code` button.
+1. Download [Windows-Docker-Mediastack](https://github.com/NolieRavioli/Windows-Docker-Mediastack/tree/main) from GitHub with the green `<> Code` button.  
    ![github-repo-code.png](https://github.com/NolieRavioli/Windows-Docker-Mediastack/blob/main/pics/github-repo-code.png)
-2. Click **Download ZIP** and extract it where you want the stack to live, for example `C:\Users\YourName\Windows-Docker-Mediastack`.
+2. Click **Download ZIP** and extract it where you want the stack to live, for example `C:\Users\YourName\Windows-Docker-Mediastack`.  
    ![github-zip.png](https://github.com/NolieRavioli/Windows-Docker-Mediastack/blob/main/pics/github-zip.png)
 
 ### Step 2 - Open PowerShell in the Repo Root
